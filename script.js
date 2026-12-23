@@ -1,3 +1,3 @@
 document.getElementById('myButton').addEventListener('click', function() {
-    alert('Hello! You just clicked the button.');
+    alert('I am going to change the command of this page');
 });   
